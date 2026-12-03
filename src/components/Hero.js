@@ -8,13 +8,13 @@ const chipIcon = { dot: "text-green h-3 w-3", check: "text-green h-5 w-5", heart
 export default async function Hero() {
   const { HERO, CONTACT_LINKS } = await getContent();
   return (
-    <section id="top" className="relative h-[calc(100vh-64px)] h-[calc(100svh-64px)] min-h-[600px] overflow-hidden bg-[#2b2a24]">
+    <section id="top" className="relative h-[calc(100vh-72px)] h-[calc(100svh-72px)] min-h-[520px] overflow-hidden bg-[#2b2a24]">
       <div className="hero-img absolute inset-0 lg:left-auto lg:w-[60%] lg:[mask-image:linear-gradient(90deg,transparent,#000_35%)]"><Img src={HERO.image} alt={HERO.alt} priority sizes="100vw" quality={78} className="object-[62%_58%] lg:object-[50%_38%]" /></div>
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,.5),transparent_22%,transparent_45%,rgba(0,0,0,.72))]" />
 
       <div className="wrap pointer-events-none absolute inset-x-0 top-0 z-10 hidden h-full lg:block">
         {HERO.chips.map((c, i) => (
-          <span key={c.text} className={`chip-l absolute ${i === 0 ? "left-8 top-[96px]" : i === 1 ? "left-8 top-[150px]" : "right-8 top-[110px]"}`} style={{ "--i": i }}>
+          <span key={c.text} className={`chip-l absolute ${i === 0 ? "left-8 top-[24px]" : i === 1 ? "left-8 top-[78px]" : "right-8 top-[38px]"}`} style={{ "--i": i }}>
             <span className="chip-float flex items-center gap-2 rounded-full bg-cream/90 px-4 py-2 text-[13px] font-semibold shadow-soft backdrop-blur" style={{ "--i": i }}><Icon n={c.icon} className={chipIcon[c.icon]} />{c.text}</span>
           </span>
         ))}

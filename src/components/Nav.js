@@ -5,8 +5,8 @@ import Icon from "./Icon";
 export default function Nav({ SITE, NAV }) {
   const [open, setOpen] = useState(false);
   return (
-    <header className="site-head fixed inset-x-0 top-0 z-50 text-ink [@supports(animation-timeline:scroll())]:text-white">
-      <div className="wrap flex h-[72px] items-start justify-between pt-3.5">
+    <header className="site-head sticky top-0 z-50 text-ink">
+      <div className="wrap flex h-[72px] items-center justify-between">
         <a href="#top" className="leading-tight" aria-label={SITE.name}>
           <span className="block text-[19px] font-bold tracking-tight">{SITE.name}</span>
           <span className="mt-0.5 block text-[12.5px] font-medium opacity-90">{SITE.tagline}</span>

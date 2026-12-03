@@ -43,11 +43,8 @@ section[id] { scroll-margin-top: 20px; }
 .marquee { display: flex; width: max-content; animation: marquee 26s linear infinite; }
 
 /* Header: sits over the photo, becomes solid when you scroll (CSS only) */
-.site-head { background: rgb(254 249 239 / .92); backdrop-filter: blur(14px); }
-@keyframes head-solid { from { background: transparent; color: #fff; box-shadow: none; } to { background: rgb(254 249 239 / .92); color: #1c1a17; box-shadow: 0 6px 24px -14px rgb(60 50 30 / .35); } }
-@supports (animation-timeline: scroll()) {
-  .site-head { backdrop-filter: none; animation: head-solid linear both; animation-timeline: scroll(root); animation-range: 40px 260px; }
-}
+.site-head { background: rgb(254 249 239 / .96); backdrop-filter: blur(14px); box-shadow: 0 6px 24px -16px rgb(60 50 30 / .3); }
+section[id] { scroll-margin-top: 84px; }
 
 /* Scroll reveals */
 @keyframes rv { from { opacity: 0; transform: translate3d(0, 30px, 0) scale(.985); } to { opacity: 1; transform: none; } }
