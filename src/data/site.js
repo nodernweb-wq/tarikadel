@@ -39,7 +39,12 @@ export const CONTACT_LINKS = {
   instagram: "https://www.instagram.com/", // TODO
   tiktok: "https://www.tiktok.com/", // TODO
 };
-
+// Social buttons in the contact section. icon: facebook | instagram | tiktok | youtube | x | linkedin | snapchat | link
+export const SOCIALS = [
+  { icon: "instagram", label: "Instagram", url: "https://www.instagram.com/" }, // TODO
+  { icon: "tiktok", label: "TikTok", url: "https://www.tiktok.com/" }, // TODO
+  { icon: "facebook", label: "Facebook", url: "https://www.facebook.com/" }, // TODO
+];
 // Order here = order on the page. Set `on: false` to hide a section.
 export const SECTIONS = [
   { id: "hero", on: true },
@@ -473,5 +478,4 @@ export const CTA = {
 
 export const FOOTER = { text: "UGC Creator & Model • Cairo, Egypt" };
 
-export const DEFAULTS = { SITE, CONTACT_LINKS, SECTIONS, NAV, HERO, BRANDS, STATS, ABOUT, WORK, SERVICES, REVIEWS, CTA, FOOTER };
-
+export const DEFAULTS = { SITE, CONTACT_LINKS, SOCIALS, SECTIONS, NAV, HERO, BRANDS, STATS, ABOUT, WORK, SERVICES, REVIEWS, CTA, FOOTER };

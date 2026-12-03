@@ -17,8 +17,8 @@ export function buildMetadata({ SITE }) {
   };
 }
 
-export function jsonLd({ SITE, HERO, SERVICES, CONTACT_LINKS: C, WORK }) {
-  const sameAs = [C.instagram, C.tiktok].filter((u) => u && u.length > 30);
+export function jsonLd({ SITE, HERO, SERVICES, CONTACT_LINKS: C, WORK, SOCIALS }) {
+  const sameAs = (SOCIALS || []).map((x) => x.url).filter((u) => u && u.length > 30);
   const person = { "@type": "Person", "@id": `${SITE.url}/#person`, name: SITE.name, jobTitle: SITE.role, url: SITE.url, image: abs(SITE, HERO.image), description: SITE.description, address: { "@type": "PostalAddress", addressLocality: SITE.city, addressCountry: "EG" }, sameAs, knowsAbout: ["UGC content", "Product reviews", "Modeling", "Social media content", "Brand partnerships"] };
   const business = {
     "@type": ["ProfessionalService", "LocalBusiness"], "@id": `${SITE.url}/#business`, name: `${SITE.name} — ${SITE.role}`, url: SITE.url, image: abs(SITE, HERO.image), description: SITE.description,
