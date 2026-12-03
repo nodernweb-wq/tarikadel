@@ -2,7 +2,6 @@
   "name": "tariq-adel-portfolio",
   "version": "1.0.0",
   "private": true,
-  "engines": { "node": "22.x" },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -17,6 +16,12 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "server-only": "^0.0.1"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "overrides": {
+    "jwks-rsa": "3.2.0"
   },
   "devDependencies": {
     "@fontsource-variable/plus-jakarta-sans": "^5.1.0",
