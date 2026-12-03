@@ -27,7 +27,7 @@ export default function Work({ covers, data: WORK }) {
               {isPlay ? <video src={w.video} controls autoPlay playsInline className="absolute inset-0 z-10 h-full w-full bg-black object-cover" /> : covers[w.id]}
               {!isPlay && <>
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/45 to-transparent" />
-                <span className="absolute right-3 top-3 flex items-center gap-1.5 rounded-full bg-cream/95 px-3 py-1.5 text-[12px] font-semibold"><Icon n="eye" className="h-3.5 w-3.5" />{w.views}</span>
+                {/* <span className="absolute right-3 top-3 flex items-center gap-1.5 rounded-full bg-cream/95 px-3 py-1.5 text-[12px] font-semibold"><Icon n="eye" className="h-3.5 w-3.5" />{w.views}</span> */}
                 <span className="absolute left-1/2 top-[47%] grid h-11 w-11 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-cream text-ink shadow-soft transition duration-500 group-hover:scale-110"><Icon n="play" className="h-[17px] w-[17px]" /></span>
                 <span className={`absolute bottom-3 left-3 rounded-full px-3 py-1 text-[11.5px] font-semibold text-cream bg-tone-${w.tone}`}>{w.label}</span>
               </>}
