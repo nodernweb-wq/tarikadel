@@ -5,7 +5,7 @@
    ========================================================================== */
 
 export const SITE = {
-  url: process.env.NEXT_PUBLIC_SITE_URL,
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://tarikadel.vercel.app",
   lang: "en",
   dir: "ltr",
   locale: "en_US",
